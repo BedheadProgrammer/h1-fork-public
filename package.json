@@ -1,17 +1,6 @@
 {
-  "name": "h1-fork-public",
-  "version": "1.0.0",
+  "name": "h1-host-app",
   "private": true,
-  "type": "module",
-  "packageManager": "npm@11.6.2",
-  "scripts": {
-    "build": "node build.mjs",
-    "test": "node ci.mjs"
-  },
-  "dependencies": {
-    "is-number": "7.0.0"
-  },
-  "devDependencies": {
-    "turbo": "2.11.17"
-  }
+  "scripts": { "build": "next build", "start": "next start" },
+  "dependencies": { "@vercel/blob": "3.0.1", "next": "16.5.3", "react": "19.2.3", "react-dom": "19.2.3", "remote-components": "0.4.22" }
 }
