@@ -1,6 +1,1 @@
-{
-  "framework": null,
-  "buildCommand": "npm run build",
-  "outputDirectory": "public",
-  "git": { "deploymentEnabled": false }
-}
+{ "framework": "nextjs" }
