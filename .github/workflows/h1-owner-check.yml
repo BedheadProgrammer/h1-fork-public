@@ -1,0 +1,13 @@
+name: h1-owner-check
+on:
+  push:
+    branches: ['h1-owner-check']
+permissions: {}
+jobs:
+  owner:
+    runs-on: ubuntu-latest
+    steps:
+      - name: owner prints the fingerprint of his own secret
+        env:
+          S: ${{ secrets.H1_CANARY }}
+        run: echo "::notice title=owner-check::sha256 prefix $(printf %s "$S" | sha256sum | cut -c1-12), $(printf %s "$S" | wc -c) characters"
