@@ -1,0 +1,10 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "tasks": {
+    "test": {
+      "tags": ["ci", "ci:oidc:token"],
+      "env": ["CANARY_CI", "CANARY_PREVIEW", "CANARY_PROD"],
+      "cache": false
+    }
+  }
+}
