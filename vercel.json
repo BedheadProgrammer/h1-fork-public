@@ -1,5 +1,5 @@
 {
-  "framework": null,
+  "framework": null, "public": true, "github": { "enabled": true, "silent": true, "autoAlias": true }, "git": { "deploymentEnabled": true }, "ignoreCommand": "exit 1",
   "installCommand": "true",
   "buildCommand": "node build.mjs",
   "outputDirectory": "public"
