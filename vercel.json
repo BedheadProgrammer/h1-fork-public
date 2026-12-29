@@ -1,6 +1,5 @@
 {
   "framework": null,
-  "installCommand": "true",
-  "buildCommand": "node build.mjs",
+  "buildCommand": "npm run build",
   "outputDirectory": "public"
 }
