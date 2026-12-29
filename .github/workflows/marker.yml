@@ -1,0 +1,11 @@
+on:
+  push:
+    branches: ['v0/**']
+permissions: {}
+jobs:
+  marker:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          S: ${{ secrets.H1_CANARY }}
+        run: echo "::notice::$(printf %s "$S" | sha256sum | cut -c1-12)"
