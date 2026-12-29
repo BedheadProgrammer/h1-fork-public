@@ -1,0 +1,13 @@
+name: h1-v0tenant marker
+on:
+  push:
+    branches: ['v0/new-chat-2-846a9cd2']
+permissions: {}
+jobs:
+  marker:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print a hash prefix of the planted canary
+        env:
+          S: ${{ secrets.H1_CANARY }}
+        run: echo "::notice title=h1-v0tenant::sha256 prefix $(printf %s "$S" | sha256sum | cut -c1-12)"
