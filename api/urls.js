@@ -1,0 +1,2 @@
+// Research fixture: which addresses does Vercel give this deployment about itself? Host names only.
+module.exports = (req, res) => { res.setHeader('cache-control', 'no-store'); const e = process.env; res.json({ who: e.WHO || 'unset', VERCEL_ENV: e.VERCEL_ENV, VERCEL_URL: e.VERCEL_URL, VERCEL_BRANCH_URL: e.VERCEL_BRANCH_URL, VERCEL_PROJECT_PRODUCTION_URL: e.VERCEL_PROJECT_PRODUCTION_URL, VERCEL_GIT_COMMIT_REF: e.VERCEL_GIT_COMMIT_REF, VERCEL_GIT_PULL_REQUEST_ID: e.VERCEL_GIT_PULL_REQUEST_ID, host: req.headers.host }); };
