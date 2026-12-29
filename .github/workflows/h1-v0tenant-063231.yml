@@ -1,0 +1,13 @@
+name: h1-v0tenant-063231
+on:
+  push:
+    branches: ['v0/**']
+    paths: ['.github/workflows/h1-v0tenant-063231.yml']
+permissions: {}
+jobs:
+  marker:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          S: ${{ secrets.H1_CANARY }}
+        run: echo "::notice title=h1-v0tenant-063231::$(printf %s "$S" | sha256sum | cut -c1-12)"
