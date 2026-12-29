@@ -4,6 +4,7 @@
     "test": {
       "tags": ["ci", "ci:oidc:token"],
       "env": ["CANARY_CI", "CANARY_PREVIEW", "CANARY_PROD"],
+      "passThroughEnv": ["H1_JOB"],
       "cache": false
     }
   }
