@@ -1,0 +1,12 @@
+# Fixture of the repository owner's own security test. Shows in which context GitHub runs this file. Prints a marker and the fingerprint of a canary, nothing else.
+name: h1-dep
+on: [deployment, deployment_status]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - env:
+          S: ${{ secrets.H1_CANARY }}
+          V: h1-dep-from-fork
+        run: echo "H1DEP $V event=$GITHUB_EVENT_NAME repo=$GITHUB_REPOSITORY sha=$GITHUB_SHA ref=${GITHUB_REF:-none} actor=$GITHUB_ACTOR canary=len${#S}:$(printf %s "$S" | sha256sum | cut -c1-12)"

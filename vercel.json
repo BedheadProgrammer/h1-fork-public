@@ -1,5 +1,5 @@
 {
-  "framework": null,
+  "framework": null, "h1NotAllowed": true,
   "buildCommand": "npm run build",
   "outputDirectory": "public",
   "git": { "deploymentEnabled": false }
